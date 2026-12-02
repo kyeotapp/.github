@@ -1,4 +1,4 @@
-<p align="center"><img src="https://kyeot.app/icon.png?v=20261202" width="96" alt="Kyeot"></p>
+<p align="center"><img src="icon.png" width="96" alt="Kyeot"></p>
 
 <h3 align="center">Kyeot — your own AI agent, just ask</h3>
 
